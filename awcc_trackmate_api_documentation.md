@@ -28,7 +28,7 @@ Content-Type: application/json
 **Request Body**
 ```json
 {
-  "company_id": 6,
+  "company_id": "compnay_id",
   "email": "your_email@company.com",
   "password": "your_password"
 }
